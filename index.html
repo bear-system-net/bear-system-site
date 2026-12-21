@@ -564,7 +564,12 @@ footer{padding:56px 24px;letter-spacing:.06em;}
   },true);
   document.addEventListener('submit',function(e){
     var f=e.target;
-    if(f&&f.action&&f.action.indexOf('formspree.io')>-1)ev('generate_lead',{form_type:'contact'});
+    if(f&&f.action&&f.action.indexOf('formspree.io')>-1){
+      /* 相談系の種別だけを見込み客として数える（採用・その他は別イベント） */
+      var k=f.querySelector('[name="お問い合わせ種別"]');
+      var lead=!k||['サービスについて','料金について','無料相談の申込み'].indexOf(k.value)>-1;
+      ev(lead?'generate_lead':'contact_other',{form_type:'contact'});
+    }
   },true);
 })();
 </script>
