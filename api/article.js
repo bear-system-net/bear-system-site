@@ -64,7 +64,7 @@ module.exports = async (req, res) => {
     {
       '@context': 'https://schema.org', '@type': type === 'blog' ? 'BlogPosting' : 'NewsArticle',
       headline: a.title, description: desc, datePublished: a.date, dateModified: a.date,
-      inLanguage: 'ja', mainEntityOfPage: url, image: ORIGIN + '/hero-top.jpg',
+      inLanguage: 'ja', mainEntityOfPage: url, image: ORIGIN + '/ogp-2.jpg',
       author: { '@type': 'Person', name: AUTHOR_NAME, jobTitle: AUTHOR_TITLE, worksFor: { '@type': 'Organization', name: SITE, url: ORIGIN + '/' }, url: ORIGIN + '/about' },
       publisher: { '@type': 'Organization', name: SITE, logo: { '@type': 'ImageObject', url: ORIGIN + '/icon-512.png' } }
     },
@@ -91,13 +91,13 @@ module.exports = async (req, res) => {
 <meta property="og:url" content="${esc(url)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:image" content="${ORIGIN}/hero-top.jpg">
+<meta property="og:image" content="${ORIGIN}/ogp-2.jpg">
 <meta property="og:site_name" content="${SITE}">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${ORIGIN}/hero-top.jpg">
+<meta name="twitter:image" content="${ORIGIN}/ogp-2.jpg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
