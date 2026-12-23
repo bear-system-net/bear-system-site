@@ -545,6 +545,16 @@ footer{padding:56px 24px;letter-spacing:.06em;}
 .recruit-hero.has-photo::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,16,32,.82) 0%,rgba(11,16,32,.62) 42%,rgba(11,16,32,0) 68%);pointer-events:none;}
 .recruit-hero.has-photo h2,.recruit-hero.has-photo p{max-width:56%;}
 @media(max-width:768px){.recruit-hero.has-photo{padding:40px 24px 200px;background-position:72% 20%;}.recruit-hero.has-photo::before{background:linear-gradient(180deg,rgba(11,16,32,.85) 0%,rgba(11,16,32,.7) 55%,rgba(11,16,32,.1) 85%);}.recruit-hero.has-photo h2,.recruit-hero.has-photo p{max-width:none;}}
+.cm-sec{padding:72px 0 64px;background:#fff}
+.cm-sec .inner{max-width:960px}
+.cm-sec h2{text-align:center;font-size:1.5rem;font-weight:800;color:var(--ink);margin-bottom:8px}
+.cm-sec .cm-lead{text-align:center;color:#5a6275;font-size:.92rem;margin-bottom:26px}
+.cm-video video{display:block;width:100%;height:auto;border-radius:14px;background:#0b1020;box-shadow:0 18px 44px rgba(11,16,32,.18)}
+.cm-desc{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cm-video{position:relative}
+.cm-video.about{margin:0 0 40px}
+.cm-video.contact{margin:0 0 28px}
+.cm-cap{font-size:.78rem;color:#7a8190;margin-top:8px;text-align:right}
 </style>
 <script>
 (function(){
@@ -608,6 +618,15 @@ footer{padding:56px 24px;letter-spacing:.06em;}
       </div>
     </div>
   </div>
+
+  <section class="cm-sec" id="cm">
+    <div class="inner">
+      <h2>30秒でわかる、ベアシステム。</h2>
+      <p class="cm-lead">現場の「あったらいいな」が、その日のうちに業務アプリになるまで。</p>
+      <div class="cm-video home"><video controls playsinline preload="none" poster="cm-poster.webp" width="1280" height="720" aria-describedby="cm-desc-home"><source src="cm-30s.mp4" type="video/mp4"></video><p id="cm-desc-home" class="cm-desc">30秒のCM：「困った」が残業している現場に、もし、ITに体温があったら。社員さんが掲示板に書き込むと、AI社員がすぐに動き、約1時間で業務アプリが動き出す。3か月で50本以上、何度頼んでも追加0円。ITに体温を。</p></div>
+      <p class="cm-cap">音が出ます　※建設関連のお客様1社の実績（2026年11月時点）</p>
+    </div>
+  </section>
 
   <section class="dark-section">
     <div class="inner">
@@ -1022,6 +1041,7 @@ footer{padding:56px 24px;letter-spacing:.06em;}
           <p class="sig">株式会社ベアシステム<br>代表取締役社長　井上 俊</p>
         </div>
       </div>
+      <div class="cm-video about"><video controls playsinline preload="none" poster="cm-poster.webp" width="1280" height="720" aria-describedby="cm-desc-about"><source src="cm-30s.mp4" type="video/mp4"></video><p id="cm-desc-about" class="cm-desc">30秒のCM：「困った」が残業している現場に、もし、ITに体温があったら。社員さんが掲示板に書き込むと、AI社員がすぐに動き、約1時間で業務アプリが動き出す。3か月で50本以上、何度頼んでも追加0円。ITに体温を。</p></div>
       <div>
         <h2 style="font-size:1.1rem;margin-bottom:20px;color:var(--ink);font-weight:800;">会社概要</h2>
         <table class="tbl">
@@ -1173,6 +1193,7 @@ footer{padding:56px 24px;letter-spacing:.06em;}
 <div id="contact" class="page">
   <div class="page-banner"><div class="banner-grid"></div><div class="banner-glow"></div><div class="overlay"></div><h1><small>CONTACT</small>お問い合わせ</h1></div>
   <div class="pb">
+    <div class="cm-video contact"><video controls playsinline preload="none" poster="cm-poster.webp" width="1280" height="720" aria-describedby="cm-desc-contact"><source src="cm-30s.mp4" type="video/mp4"></video><p id="cm-desc-contact" class="cm-desc">30秒のCM：「困った」が残業している現場に、もし、ITに体温があったら。社員さんが掲示板に書き込むと、AI社員がすぐに動き、約1時間で業務アプリが動き出す。3か月で50本以上、何度頼んでも追加0円。ITに体温を。</p></div>
     <div class="contact-layout">
       <div class="contact-panel">
         <h3>お気軽にご相談ください</h3>
