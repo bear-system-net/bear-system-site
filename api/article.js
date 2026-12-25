@@ -54,6 +54,7 @@ module.exports = async (req, res) => {
   const url = ORIGIN + '/' + type + '/' + encodeURIComponent(a.id);
   const title = a.title + '｜' + SITE;
   const desc = makeDescription(a.body);
+  const OGIMG = /^[a-z0-9-]+\.jpg$/.test(a.poster || '') ? a.poster : 'ogp-2.jpg';
   const dateDot = String(a.date).replace(/-/g, '.');
   const related = articles
     .filter(function (x) { return x.type === a.type && String(x.id) !== id; })
@@ -64,7 +65,7 @@ module.exports = async (req, res) => {
     {
       '@context': 'https://schema.org', '@type': type === 'blog' ? 'BlogPosting' : 'NewsArticle',
       headline: a.title, description: desc, datePublished: a.date, dateModified: a.date,
-      inLanguage: 'ja', mainEntityOfPage: url, image: ORIGIN + '/ogp-2.jpg',
+      inLanguage: 'ja', mainEntityOfPage: url, image: ORIGIN + '/' + OGIMG,
       author: { '@type': 'Person', name: AUTHOR_NAME, jobTitle: AUTHOR_TITLE, worksFor: { '@type': 'Organization', name: SITE, url: ORIGIN + '/' }, url: ORIGIN + '/about' },
       publisher: { '@type': 'Organization', name: SITE, logo: { '@type': 'ImageObject', url: ORIGIN + '/icon-512.png' } }
     },
@@ -91,13 +92,13 @@ module.exports = async (req, res) => {
 <meta property="og:url" content="${esc(url)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:image" content="${ORIGIN}/ogp-2.jpg">
+<meta property="og:image" content="${ORIGIN}/${OGIMG}">
 <meta property="og:site_name" content="${SITE}">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${ORIGIN}/ogp-2.jpg">
+<meta name="twitter:image" content="${ORIGIN}/${OGIMG}">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -154,7 +155,7 @@ footer a{color:rgba(255,255,255,.75);text-decoration:none}
 <p class="date"><time datetime="${esc(a.date)}">${esc(dateDot)}</time></p>
 <h1>${esc(a.title)}</h1>
 <p class="byline">著者：<a href="/about">${SITE} ${AUTHOR_TITLE} ${AUTHOR_NAME}</a>　公開日：<time datetime="${esc(a.date)}">${esc(dateDot)}</time></p>
-${renderBody(a.body)}
+${(/^[a-z0-9-]+\.mp4$/.test(a.video||'') ? '<div style="margin:8px 0 28px"><video controls playsinline preload="none" poster="/'+((/^[a-z0-9-]+\.(jpg|webp)$/.test(a.poster||''))?a.poster:'ogp-2.jpg')+'" style="display:block;width:100%;height:auto;border-radius:12px;background:#0b1020"><source src="/'+a.video+'" type="video/mp4"></video></div>' : '')}${renderBody(a.body)}
 </article>
 <div class="cta">
 <p>「うちの場合はどうなるか」が気になりましたら、<br>30分ほど、オンラインでお話を伺えます。</p>
