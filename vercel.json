@@ -17,6 +17,10 @@
       "destination": "/api/sitemap"
     },
     {
+      "source": "/manga",
+      "destination": "/manga.html"
+    },
+    {
       "source": "/blog/:id",
       "destination": "/api/article?type=blog&id=:id"
     },

@@ -555,6 +555,18 @@ footer{padding:56px 24px;letter-spacing:.06em;}
 .cm-video.about{margin:0 0 40px}
 .cm-video.contact{margin:0 0 28px}
 .cm-cap{font-size:.78rem;color:#7a8190;margin-top:8px;text-align:right}
+.manga-sec{padding:64px 0;background:#f4f2ec}
+.manga-sec .inner{max-width:960px;display:flex;gap:44px;align-items:center}
+.manga-cover{flex:0 0 260px;display:block;position:relative;border-radius:6px;overflow:hidden;box-shadow:0 18px 40px rgba(11,16,32,.25);transition:transform .3s}
+.manga-cover:hover{transform:translateY(-4px) rotate(-.5deg)}
+.manga-cover img{display:block;width:100%;height:auto}
+.manga-cover .badge{position:absolute;right:10px;top:10px;background:var(--gold,#c9a961);color:#0b1020;font-size:.72rem;font-weight:800;padding:4px 10px;border-radius:4px}
+.manga-txt .ey{font-size:.72rem;letter-spacing:.25em;color:#a8893f;font-weight:700}
+.manga-txt h2{font-size:1.6rem;font-weight:900;color:var(--ink);margin:8px 0 14px;line-height:1.45}
+.manga-txt p{color:#4a5263;font-size:.95rem;line-height:1.95;margin-bottom:22px}
+.manga-btn{display:inline-block;background:#0b1020;color:#fff;text-decoration:none;font-weight:700;padding:14px 30px;border-radius:8px;transition:background .2s}
+.manga-btn:hover{background:#2d6be4}
+@media(max-width:720px){.manga-sec .inner{flex-direction:column;gap:26px;text-align:center}.manga-cover{flex:none;width:62%;max-width:260px}}
 </style>
 <script>
 (function(){
@@ -625,6 +637,18 @@ footer{padding:56px 24px;letter-spacing:.06em;}
       <p class="cm-lead">現場の「あったらいいな」が、その日のうちに業務アプリになるまで。</p>
       <div class="cm-video home"><video controls playsinline preload="none" poster="cm-poster.webp" width="1280" height="720" aria-describedby="cm-desc-home"><source src="cm-30s-v2.mp4" type="video/mp4"></video><p id="cm-desc-home" class="cm-desc">30秒のCM：「困った」が残業している現場に、もし、ITに体温があったら。社員さんが掲示板に書き込むと、AI社員がすぐに動き、約1時間で業務アプリが動き出す。3か月で50本以上、何度頼んでも追加0円。ITに体温を。</p></div>
       <p class="cm-cap">音が出ます　※建設関連のお客様1社の実績（2026年11月時点）</p>
+    </div>
+  </section>
+
+  <section class="manga-sec" id="manga">
+    <div class="inner">
+      <a class="manga-cover" href="/manga"><span class="badge">全10ページ</span><img src="/manga/cover.webp" width="512" height="768" loading="lazy" alt="漫画「社外のシステム部門」1ページ目"></a>
+      <div class="manga-txt">
+        <div class="ey">MANGA</div>
+        <h2>漫画でわかる、ベアシステム<br>「社外のシステム部門」</h2>
+        <p>ソフトが増えるたびに、入力も覚えることも増えていく――。社員30名の建設会社が、ベアシステムとAI社員に“システム部門”を丸ごと任せて、少しずつ変わっていく物語です。電子書籍のように、1ページずつめくって読めます。</p>
+        <a class="manga-btn" href="/manga">漫画を読む（無料）</a>
+      </div>
     </div>
   </section>
 

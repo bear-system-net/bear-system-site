@@ -155,7 +155,7 @@ footer a{color:rgba(255,255,255,.75);text-decoration:none}
 <p class="date"><time datetime="${esc(a.date)}">${esc(dateDot)}</time></p>
 <h1>${esc(a.title)}</h1>
 <p class="byline">著者：<a href="/about">${SITE} ${AUTHOR_TITLE} ${AUTHOR_NAME}</a>　公開日：<time datetime="${esc(a.date)}">${esc(dateDot)}</time></p>
-${(/^[a-z0-9-]+\.mp4$/.test(a.video||'') ? '<div style="margin:8px 0 28px"><video controls playsinline preload="none" poster="/'+((/^[a-z0-9-]+\.(jpg|webp)$/.test(a.poster||''))?a.poster:'ogp-2.jpg')+'" style="display:block;width:100%;height:auto;border-radius:12px;background:#0b1020"><source src="/'+a.video+'" type="video/mp4"></video></div>' : '')}${renderBody(a.body)}
+${(/^[a-z0-9-]+\.mp4$/.test(a.video||'') ? '<div style="margin:8px 0 28px"><video controls playsinline preload="none" poster="/'+((/^[a-z0-9-]+\.(jpg|webp)$/.test(a.poster||''))?a.poster:'ogp-2.jpg')+'" style="display:block;width:100%;height:auto;border-radius:12px;background:#0b1020"><source src="/'+a.video+'" type="video/mp4"></video></div>' : '')}${(/^\/[a-z0-9\/-]*$/.test(a.cta_href||'') ? '<a href="'+a.cta_href+'" style="display:block;margin:8px 0 26px;text-decoration:none">'+((/^[a-z0-9\/-]+\.(jpg|webp)$/.test(a.cta_img||''))?'<img src="/'+a.cta_img+'" alt="'+esc(a.cta_label||'')+'" style="display:block;width:100%;max-width:420px;height:auto;margin:0 auto 14px;border-radius:8px;box-shadow:0 12px 30px rgba(11,16,32,.2)" loading="lazy">':'')+'<span style="display:block;max-width:420px;margin:0 auto;text-align:center;background:#0b1020;color:#fff;font-weight:700;padding:14px 20px;border-radius:8px">'+esc(a.cta_label||'詳しく見る')+'</span></a>' : '')}${renderBody(a.body)}
 </article>
 <div class="cta">
 <p>「うちの場合はどうなるか」が気になりましたら、<br>30分ほど、オンラインでお話を伺えます。</p>

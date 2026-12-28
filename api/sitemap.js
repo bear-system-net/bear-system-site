@@ -12,6 +12,7 @@ const PAGES = [
   ['contact', 'yearly', '0.6'],
   ['recruit', 'yearly', '0.5'],
   ['shiryo', 'monthly', '0.6'],
+  ['manga', 'monthly', '0.6'],
   ['privacy', 'yearly', '0.3']
 ];
 

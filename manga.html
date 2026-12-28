@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>漫画でわかる、ベアシステム「社外のシステム部門」｜株式会社ベアシステム</title>
+<meta name="description" content="既製ソフトが増えるほど仕事が増える――。社員30名の建設会社が、ベアシステムとAI社員に“システム部門”を丸ごと任せて変わっていく物語。全10ページ、無料で読めます。">
+<link rel="canonical" href="https://www.bear-system.net/manga">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.bear-system.net/manga">
+<meta property="og:title" content="漫画でわかる、ベアシステム「社外のシステム部門」">
+<meta property="og:description" content="社員30名の建設会社が、ベアシステムとAI社員に“システム部門”を丸ごと任せて変わっていく物語。全10ページ、無料で読めます。">
+<meta property="og:image" content="https://www.bear-system.net/manga/ogp.jpg">
+<meta property="og:site_name" content="株式会社ベアシステム">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.bear-system.net/manga/ogp.jpg">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="image" href="/manga/p01.webp">
+<style>
+:root{--ink:#0b1020;--gold:#c9a961;--bar:52px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#15181f;color:#fff;font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;overscroll-behavior:none}
+body{display:flex;flex-direction:column;height:100dvh;overflow:hidden;-webkit-user-select:none;user-select:none}
+header{height:var(--bar);flex:0 0 var(--bar);display:flex;align-items:center;justify-content:space-between;padding:0 14px;background:var(--ink);border-bottom:1px solid rgba(255,255,255,.08)}
+header a{color:#fff;text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700}
+.brand img{width:34px;height:24px}
+.ttl{font-size:.8rem;color:rgba(255,255,255,.7);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0 10px}
+.ttl b{color:var(--gold);font-weight:700}
+.cnt{font-size:.82rem;color:rgba(255,255,255,.8);font-variant-numeric:tabular-nums;white-space:nowrap}
+main{flex:1;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:pan-y pinch-zoom}
+.stage{position:relative;height:100%;width:100%;display:flex;align-items:center;justify-content:center;padding:10px 64px}
+.stage img{max-height:100%;max-width:100%;height:auto;width:auto;display:block;box-shadow:0 10px 40px rgba(0,0,0,.55);background:#fff;aspect-ratio:2/3;transition:opacity .18s}
+.stage img.fade{opacity:.15}
+.nav{position:absolute;top:0;bottom:0;width:22%;max-width:200px;display:flex;align-items:center;border:0;background:transparent;color:#fff;cursor:pointer;z-index:2}
+.nav.prev{left:0;justify-content:flex-start;padding-left:10px}
+.nav.next{right:0;justify-content:flex-end;padding-right:10px}
+.nav span{width:46px;height:46px;border-radius:50%;background:rgba(11,16,32,.75);border:1px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-size:1.4rem;transition:background .2s,transform .2s}
+.nav:hover span{background:var(--gold);color:var(--ink);transform:scale(1.06)}
+.nav[disabled]{opacity:0;pointer-events:none}
+footer{flex:0 0 auto;background:var(--ink);border-top:1px solid rgba(255,255,255,.08);padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+.bar{height:4px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden;margin-bottom:8px}
+.bar i{display:block;height:100%;background:var(--gold);width:10%;transition:width .25s}
+.thumbs{display:flex;gap:6px;justify-content:center;overflow-x:auto;scrollbar-width:none}
+.thumbs::-webkit-scrollbar{display:none}
+.thumbs button{flex:0 0 auto;width:34px;height:34px;border-radius:6px;border:1px solid rgba(255,255,255,.2);background:transparent;color:rgba(255,255,255,.75);font-size:.78rem;cursor:pointer}
+.thumbs button.on{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
+.hint{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(11,16,32,.85);border:1px solid rgba(255,255,255,.2);font-size:.78rem;padding:6px 14px;border-radius:20px;pointer-events:none;transition:opacity .6s;z-index:3;white-space:nowrap}
+/* end card */
+.end{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(11,16,32,.94);z-index:4;padding:24px}
+.end.show{display:flex}
+.end-box{max-width:520px;text-align:center}
+.end-box .ey{color:var(--gold);font-size:.78rem;letter-spacing:.2em;font-weight:700}
+.end-box h2{font-family:'Noto Serif JP',serif;font-size:1.6rem;margin:10px 0 12px;line-height:1.5}
+.end-box p{font-size:.9rem;color:rgba(255,255,255,.78);line-height:1.9;margin-bottom:22px}
+.btns{display:flex;flex-direction:column;gap:10px}
+.btns a,.btns button{display:block;padding:14px 18px;border-radius:8px;font-weight:700;font-size:.95rem;text-decoration:none;cursor:pointer;border:1px solid rgba(255,255,255,.28);background:transparent;color:#fff;font-family:inherit}
+.btns .pri{background:linear-gradient(135deg,#2d6be4,#4a86f0);border:0}
+.btns .sm{font-size:.82rem;padding:10px;color:rgba(255,255,255,.7)}
+@media(max-width:640px){
+  .stage{padding:6px 0}
+  .nav{width:30%}
+  .nav span{width:38px;height:38px;font-size:1.1rem;opacity:.75}
+  .ttl{display:none}
+  .thumbs{gap:4px;justify-content:flex-start}
+  .thumbs button{width:28px;height:30px;font-size:.72rem}
+  .thumbs{justify-content:center}
+}
+</style>
+<script>
+(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-FMRVBGEDB9';document.head.appendChild(s);
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-FMRVBGEDB9');})();
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><img src="/logo-mark-nav.png" alt="" width="34" height="24">ベアシステム</a>
+  <div class="ttl">漫画でわかる、ベアシステム <b>「社外のシステム部門」</b></div>
+  <div class="cnt" id="cnt">1 / 10</div>
+</header>
+<main id="main">
+  <button class="nav prev" id="prev" aria-label="前のページ"><span>‹</span></button>
+  <div class="stage"><img id="pg" src="/manga/p01.webp" width="1024" height="1536" alt="漫画「社外のシステム部門」1ページ目"></div>
+  <button class="nav next" id="next" aria-label="次のページ"><span>›</span></button>
+  <div class="hint" id="hint">右の矢印・スワイプ・キーボードの → で次のページへ</div>
+  <div class="end" id="end">
+    <div class="end-box">
+      <div class="ey">THANK YOU FOR READING</div>
+      <h2>御社にも、<br>“社外のシステム部門”を。</h2>
+      <p>年間契約で、ベアシステムとAI社員が御社のシステム部門になります。<br>何本作っても、何度直しても追加の制作費はかかりません。<br>作ったものは、すべて御社の持ち物です。</p>
+      <div class="btns">
+        <a class="pri" href="/contact">まずは無料で相談する</a>
+        <a href="/shiryo">3分で分かるご紹介資料</a>
+        <button class="sm" id="again">最初から読む</button>
+        <a class="sm" href="/">ホームページへ戻る</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="bar"><i id="bar"></i></div>
+  <div class="thumbs" id="thumbs"></div>
+</footer>
+<script>
+(function(){
+  var N=10, cur=0, END=N; // index N = end card
+  var pg=document.getElementById('pg'), cnt=document.getElementById('cnt'), bar=document.getElementById('bar'),
+      prev=document.getElementById('prev'), next=document.getElementById('next'), end=document.getElementById('end'),
+      thumbs=document.getElementById('thumbs'), hint=document.getElementById('hint');
+  function src(i){return '/manga/p'+(i<9?'0':'')+(i+1)+'.webp';}
+  var cache={};
+  function pre(i){if(i>=0&&i<N&&!cache[i]){var im=new Image();im.src=src(i);cache[i]=im;}}
+  for(var i=0;i<N;i++){(function(i){var b=document.createElement('button');b.textContent=i+1;b.setAttribute('aria-label',(i+1)+'ページ目へ');b.onclick=function(){go(i)};thumbs.appendChild(b);})(i);}
+  function go(i,push){
+    if(i<0)i=0; if(i>END)i=END;
+    cur=i;
+    if(i===END){end.classList.add('show');}
+    else{
+      end.classList.remove('show');
+      pg.classList.add('fade');
+      var s=src(i);
+      var done=function(){pg.classList.remove('fade');};
+      var im=cache[i]||new Image(); im.src=s; cache[i]=im;
+      if(im.complete){pg.src=s;done();} else {im.onload=function(){if(cur===i){pg.src=s;done();}};}
+      pg.alt='漫画「社外のシステム部門」'+(i+1)+'ページ目';
+      pre(i+1);pre(i+2);pre(i-1);
+    }
+    var shown=Math.min(i,N-1);
+    cnt.textContent=(i===END?'読了':(i+1)+' / '+N);
+    bar.style.width=((Math.min(i+1,N))/N*100)+'%';
+    prev.disabled=(i===0);
+    next.disabled=(i===END);
+    var bs=thumbs.children; for(var k=0;k<bs.length;k++){bs[k].classList.toggle('on',k===shown&&i!==END);}
+    try{history.replaceState(null,'',i===0?location.pathname:'#p'+(Math.min(i,N-1)+1));}catch(e){}
+    if(i>0)hint.style.opacity=0;
+    if(window.gtag){try{gtag('event','manga_page',{page_number:i===END?'end':i+1});}catch(e){}}
+  }
+  prev.onclick=function(){go(cur-1)};
+  next.onclick=function(){go(cur+1)};
+  document.getElementById('again').onclick=function(){go(0)};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();go(cur+1);}
+    else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1);}
+    else if(e.key==='Home'){go(0);} else if(e.key==='End'){go(N-1);}
+  });
+  var sx=null,sy=null,st=0;
+  var m=document.getElementById('main');
+  m.addEventListener('touchstart',function(e){if(e.touches.length!==1){sx=null;return;}sx=e.touches[0].clientX;sy=e.touches[0].clientY;st=Date.now();},{passive:true});
+  m.addEventListener('touchend',function(e){
+    if(sx===null)return; var t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy; sx=null;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3&&Date.now()-st<800){go(cur+(dx<0?1:-1));}
+  },{passive:true});
+  var h=(location.hash.match(/^#p(\d+)$/)||[])[1];
+  go(h?Math.max(0,Math.min(N-1,parseInt(h,10)-1)):0);
+  setTimeout(function(){hint.style.opacity=0},4500);
+})();
+</script>
+</body>
+</html>
